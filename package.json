@@ -1,0 +1,20 @@
+{
+  "name": "dd-ai-reply-with-approval",
+  "version": "1.0.0",
+  "description": "Example: draft a chat reply with the Dirty Dialogues API and send it only after a human approves it.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "start:env": "node --env-file=.env dist/index.js"
+  },
+  "keywords": ["dirtydialogues", "crm", "ai-agent", "creator-economy", "api", "human-in-the-loop"],
+  "license": "MIT",
+  "engines": { "node": ">=20.6" },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
